@@ -1,48 +1,67 @@
-# Hi, I'm Mason 👋
 
-I'm a student at **El Camino College**, learning **Computer Information Systems** with a growing focus on **Cybersecurity**, **Python programming**, and **IT fundamentals**.
+# Hi, I'm Mason
 
-I enjoy building small, practical projects to strengthen my understanding of programming concepts and system operations. My GitHub is where I document my progress, practice, and mini-projects as I move toward a career in technology.
+I'm a Computer Information Systems student at El Camino College, focused on IT Support, Networking, and IT Infrastructure.
 
----
+I currently work as a student employee in the Computer Information Systems department, gaining hands-on experience in IT lab operations, virtualization, system configuration, and technical troubleshooting.
 
-## 🔧 Technologies & Tools I’m Learning
-- Python (functions, loops, conditions, file I/O)
-- Git & GitHub (version control)
-- Terminal / Bash basics
-- Cybersecurity fundamentals (SOC basics, security concepts)
-- IT support skills (Help Desk fundamentals)
+I use GitHub to document my technical learning, hands-on labs, personal projects, and troubleshooting practice.
 
 ---
 
-## 📚 Current Learning Path
-- Python basics → mini projects  
-- Git & GitHub version control  
-- CIS classes at El Camino College  
-- Beginning cybersecurity concepts  
-- Building personal projects toward an IT / Cybersecurity role  
+## Technical Skills & Tools
+
+- IT Support and Technical Troubleshooting
+- Windows, Linux, and macOS
+- Networking Fundamentals (TCP/IP, DNS, DHCP)
+- Cisco Packet Tracer
+- Wireshark and Nmap
+- Virtualization (Proxmox VE and VirtualBox)
+- NETLAB+ and Kasm Workspaces
+- TrueNAS and Network Storage
+- HPE iLO and Server Hardware Diagnostics
+- Terminal, Bash, and Python Fundamentals
+- Git and GitHub
+- Cybersecurity Fundamentals
 
 ---
 
-## 🧪 Featured Project
-### **python-practice**
-A collection of small Python exercises and mini-projects, including:
-- Basic arithmetic operations  
-- Conditions and loops  
-- Functions and simple scripts  
-- A command-line to-do app  
-- A console calculator  
+## Current Learning Focus
 
-👉 Check it out here:  
-https://github.com/mason1360/python-practice
+- Hands-on and Remote IT Support
+- End-User Support and System Troubleshooting
+- Network Connectivity and Diagnostics
+- Windows Administration and Active Directory Fundamentals
+- Hardware and Software Troubleshooting
+- Remote Infrastructure Troubleshooting
+- Technical Documentation
 
 ---
 
-## 📩 Connect
-- **LinkedIn:** https://www.linkedin.com/in/mason-eslami
-- **GitHub:** https://github.com/mason1360  
+## Personal Projects & Labs
+
+### TrueNAS Home Lab
+
+Hands-on practice with virtual machine deployment, network storage, ZFS, SMB file sharing, and network configuration.
+
+### Networking & Troubleshooting Practice
+
+Practical exercises involving network connectivity, IP addressing, packet analysis, and diagnostic tools.
+
+### Python Practice
+
+A collection of foundational Python exercises and small programming projects.
+
+[View Python Repository](https://github.com/mason1360/python-practice)
 
 ---
 
-### ⭐ My Goal
-To build a strong foundation in Python, IT, and Cybersecurity — one small project at a time.
+## Career Goal
+
+To build a career as an IT Support Technician, combining hands-on technical support, networking knowledge, and remote troubleshooting skills.
+
+---
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/mason-eslami/)
